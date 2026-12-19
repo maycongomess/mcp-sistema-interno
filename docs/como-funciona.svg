@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Como funciona o MCP do sistema interno</title>
+  <desc id="d">A pessoa conecta o Claude com o login dela no sistema. O servidor MCP fica dentro do sistema e oferece ferramentas de leitura e de gravação que usam as mesmas consultas e as mesmas permissões das telas.</desc>
+  <defs>
+    <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1e2a3d"/></pattern>
+    <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#5b6f91"/></marker>
+    <path id="ida" d="M 290 236 L 398 236"/>
+    <path id="volta" d="M 398 296 L 290 296"/>
+    <path id="ida2" d="M 862 236 L 968 236"/>
+    <path id="volta2" d="M 968 296 L 862 296"/>
+  </defs>
+  <rect width="1280" height="560" rx="18" fill="#0b1220"/>
+  <rect width="1280" height="560" rx="18" fill="url(#pontos)"/>
+
+  <g fill="none" stroke="#5b6f91" stroke-width="2" marker-end="url(#seta)">
+    <use href="#ida"/><use href="#volta"/><use href="#ida2"/><use href="#volta2"/>
+  </g>
+  <g filter="url(#brilho)">
+    <circle r="4.5" fill="#f4b49a"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#ida"/></animateMotion></circle>
+    <circle r="4.5" fill="#93c5fd"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#volta"/></animateMotion></circle>
+    <circle r="4.5" fill="#f4b49a"><animateMotion dur="1.8s" begin=".45s" repeatCount="indefinite"><mpath href="#ida2"/></animateMotion></circle>
+    <circle r="4.5" fill="#93c5fd"><animateMotion dur="1.8s" begin="1.35s" repeatCount="indefinite"><mpath href="#volta2"/></animateMotion></circle>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="344" y="222" fill="#8a9bb5" font-size="13" text-anchor="middle">pedido</text>
+    <text x="344" y="318" fill="#8a9bb5" font-size="13" text-anchor="middle">resposta</text>
+    <text x="915" y="222" fill="#8a9bb5" font-size="13" text-anchor="middle">consulta</text>
+    <text x="915" y="318" fill="#8a9bb5" font-size="13" text-anchor="middle">dados</text>
+
+    <!-- Claude -->
+    <rect x="40" y="150" width="250" height="232" rx="14" fill="#1b140f" stroke="#d97757" stroke-width="1.6"/>
+    <g transform="translate(74 186)" stroke="#d97757" stroke-width="2.4" stroke-linecap="round"><path d="M-9 0H9M0-9V9M-6.4-6.4 6.4 6.4M-6.4 6.4 6.4-6.4"/></g>
+    <text x="94" y="192" fill="#ffffff" font-size="20" font-weight="600">Claude</text>
+    <text x="62" y="236" fill="#d2dbe8" font-size="15">claude.ai e celular</text>
+    <text x="62" y="262" fill="#d2dbe8" font-size="15">Claude Code</text>
+    <text x="62" y="288" fill="#d2dbe8" font-size="15">tarefas agendadas</text>
+    <rect x="62" y="314" width="206" height="46" rx="10" fill="#120e0b" stroke="#4a3022"/>
+    <text x="78" y="335" fill="#f4b49a" font-size="13" font-weight="600">Login da própria pessoa</text>
+    <text x="78" y="352" fill="#b99a8a" font-size="12.5">OAuth 2.1, sem chave colada</text>
+
+    <!-- Servidor MCP -->
+    <rect x="398" y="50" width="464" height="440" rx="16" fill="#111b2e" stroke="#3b82f6" stroke-opacity=".75" stroke-width="1.6"/>
+    <text x="424" y="88" fill="#ffffff" font-size="20" font-weight="600">Servidor MCP, dentro do sistema</text>
+    <text x="424" y="112" fill="#9fb0c8" font-size="14">Cada ferramenta chama a mesma consulta da tela.</text>
+
+    <text x="424" y="152" fill="#93c5fd" font-size="13" font-weight="600" letter-spacing="1">LER</text>
+    <g font-family="ui-monospace, Consolas, 'SF Mono', Menlo, monospace" font-size="13">
+      <rect x="424" y="164" width="132" height="30" rx="8" fill="#0f1a2c" stroke="#22314b"/><text x="438" y="184" fill="#d2dbe8">listar_clientes</text>
+      <rect x="564" y="164" width="96" height="30" rx="8" fill="#0f1a2c" stroke="#22314b"/><text x="578" y="184" fill="#d2dbe8">contratos</text>
+      <rect x="668" y="164" width="80" height="30" rx="8" fill="#0f1a2c" stroke="#22314b"/><text x="682" y="184" fill="#d2dbe8">tickets</text>
+      <rect x="424" y="202" width="412" height="30" rx="8" fill="#0f1a2c" stroke="#3b82f6" stroke-opacity=".6"/><text x="438" y="222" fill="#93c5fd">ler_tela</text>
+    </g>
+    <text x="512" y="222" fill="#9fb0c8" font-size="13.5">abre qualquer outra tela, com os mesmos filtros</text>
+
+    <text x="424" y="274" fill="#fcd34d" font-size="13" font-weight="600" letter-spacing="1">GRAVAR</text>
+    <g font-family="ui-monospace, Consolas, 'SF Mono', Menlo, monospace" font-size="13">
+      <rect x="424" y="286" width="110" height="30" rx="8" fill="#0f1a2c" stroke="#22314b"/><text x="438" y="306" fill="#d2dbe8">abrir_ticket</text>
+      <rect x="542" y="286" width="150" height="30" rx="8" fill="#0f1a2c" stroke="#22314b"/><text x="556" y="306" fill="#d2dbe8">responder_ticket</text>
+      <rect x="424" y="324" width="412" height="30" rx="8" fill="#0f1a2c" stroke="#f5b544" stroke-opacity=".6"/><text x="438" y="344" fill="#fcd34d">enviar_formulario</text>
+    </g>
+    <text x="580" y="344" fill="#9fb0c8" font-size="13.5">preenche qualquer formulário</text>
+
+    <line x1="424" y1="378" x2="836" y2="378" stroke="#22314b"/>
+    <g font-size="14" fill="#d2dbe8">
+      <circle cx="432" cy="404" r="4" fill="#4ade80"/><text x="446" y="409">Só o que a pessoa já vê na tela</text>
+      <circle cx="432" cy="430" r="4" fill="#4ade80"/><text x="446" y="435">Grava em nome dela; apagar, só depois de ela confirmar</text>
+      <circle cx="432" cy="456" r="4" fill="#4ade80"/><text x="446" y="461">Listas paginadas e limite de chamadas por minuto</text>
+    </g>
+
+    <!-- Sistema -->
+    <rect x="968" y="150" width="272" height="232" rx="14" fill="#111b2e" stroke="#2b3a55" stroke-width="1.5"/>
+    <text x="990" y="186" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1">SISTEMA</text>
+    <text x="990" y="214" fill="#ffffff" font-size="19" font-weight="600">Mesmas telas,</text>
+    <text x="990" y="238" fill="#ffffff" font-size="19" font-weight="600">mesmas regras</text>
+    <text x="990" y="270" fill="#9fb0c8" font-size="14">O número que o Claude responde</text>
+    <text x="990" y="290" fill="#9fb0c8" font-size="14">é o mesmo da tela.</text>
+    <text x="990" y="322" fill="#9fb0c8" font-size="14">Se a regra da tela muda, o teste</text>
+    <text x="990" y="342" fill="#9fb0c8" font-size="14">do MCP avisa.</text>
+  </g>
+</svg>
