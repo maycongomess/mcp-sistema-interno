@@ -35,6 +35,12 @@ As decisões que guiaram o projeto:
 
 Laravel (PHP) · Laravel MCP · OAuth 2.1 com Laravel Passport · PHPUnit
 
+## Resultado
+
+- **9 pessoas** já usaram o Claude ligado ao sistema.
+- **Mais de 76 mil chamadas** entre outubro e dezembro de 2026, somando as pessoas e as rotinas automáticas. **99%** responderam sem erro.
+- Com **18 ferramentas**, o Claude alcança mais de 200 telas do sistema e mais de 350 ações.
+
 ## Como foi feito
 
 Desenhei a solução, as regras de acesso e as ferramentas, e construí com o Claude Code. Está em uso no dia a dia de uma equipe.
